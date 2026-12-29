@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Vellaiyammal</title>
+
+<style>
+body {
+    text-align: center;
+    font-family: Arial;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    padding: 40px 10px;
+}
+
+h1 {
+    color: #a00058;
+}
+
+.cake {
+    font-size: 100px;
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+    to { transform: translateY(-15px); }
+}
+
+button {
+    background: #ff0080;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#message {
+    display: none;
+    color: #800040;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.balloon {
+    position: fixed;
+    bottom: -100px;
+    animation: fly 7s linear infinite;
+    font-size: 40px;
+}
+
+@keyframes fly {
+    to { transform: translateY(-120vh); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday! 🎉</h1>
+
+<h2>Dear Vellaiyammal Ma'am ❤️</h2>
+
+<div class="cake">🎂</div>
+
+<p>A Little Surprise Is Waiting For You!</p>
+
+<button onclick="showWish()">
+Open Your Birthday Surprise 🎁
+</button>
+
+<div id="message">
+
+<h2>🌸 Many More Happy Returns of the Day! 🌸</h2>
+
+<p>
+Wishing you a wonderful birthday!
+</p>
+
+<p>
+May your life always be filled with
+good health, happiness, peace and
+countless beautiful moments.
+</p>
+
+<p>
+May God bless you with many more
+wonderful years! ❤️
+</p>
+
+<h1>🎂💐🎉</h1>
+
+<h2>Keep Smiling and Stay Blessed!</h2>
+
+</div>
+
+<script>
+
+function showWish() {
+
+    document.getElementById("message").style.display = "block";
+
+}
+
+for (let i = 0; i < 10; i++) {
+
+    let balloon = document.createElement("div");
+
+    balloon.className = "balloon";
+    balloon.innerHTML = "🎈";
+    balloon.style.left = Math.random() * 100 + "vw";
+    balloon.style.animationDelay = Math.random() * 7 + "s";
+
+    document.body.appendChild(balloon);
+}
+
+</script>
+
+</body>
+</html>
